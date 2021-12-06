@@ -1,3 +1,1 @@
-Welcome to the psyntur wiki!
-
-[foo](How-to-contribute-to-this-package)
+* [How to contribute to this package](How-to-contribute-to-this-package)
